@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded and exported documents
+raw/
+spiders/raw/
+*.pdf
+*.jsonl
+
+.env
+.vscode/
